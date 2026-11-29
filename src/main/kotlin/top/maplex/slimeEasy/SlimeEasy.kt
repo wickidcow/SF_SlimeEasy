@@ -25,7 +25,7 @@ class SlimeEasy : JavaPlugin() {
 
     override fun onEnable() {
         instance = this
-        logger.info("Making Slimefun a little easier! | Original SlimeEasy by FxRayHughes | Maintained by wickidcow")
+        logger.info("✦ ⚙ Loading SlimeEasy... ✦ | Original SlimeEasy by FxRayHughes | Maintained by wickidcow")
         // 释放默认配置并加载独立语言文件，确保注册物品前文本已就绪
         saveDefaultConfig()
         I18n.load()
